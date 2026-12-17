@@ -9,11 +9,11 @@ const BOLOS = [
     { nome: "Chocolate", preco: 65, foto: "img/chocolate.jpg", texto: "Massa clara com pontinhos de chocolate, recheio e cobertura de chocolate." },
     { nome: "Morango", preco: 75, foto: "img/morango.jpg", texto: "Massa branca com creme, chantilly e morangos com calda por cima." },
     { nome: "Cenoura", preco: 50, foto: "img/cenoura.jpg", texto: "Massa de cenoura com nozes, recheio e cobertura branca cremosa." },
-    { nome: "Brigadeiro", preco: 70, texto: "Massa de chocolate com recheio e cobertura de brigadeiro." },
-    { nome: "Coco com chocolate", preco: 70, texto: "Massa branca, recheio de coco e cobertura de chocolate." },
-    { nome: "Limão", preco: 60, texto: "Massa leve com creme de limão." },
-    { nome: "Red velvet", preco: 80, texto: "Massa vermelha aveludada com creme branco." },
-    { nome: "Fubá com goiabada", preco: 45, texto: "Bolo caseiro de fubá com pedaços de goiabada." }
+    { nome: "Trufado de chocolate", preco: 70, foto: "img/brigadeiro.jpg", texto: "Massa de chocolate com calda de chocolate, mousse e bolinhas crocantes." },
+    { nome: "Amêndoas com chocolate", preco: 70, foto: "img/coco.jpg", texto: "Massa amanteigada com cobertura de chocolate, amêndoas, nozes e pistache." },
+    { nome: "Limão", preco: 60, foto: "img/limao.jpg", texto: "Massa fofinha com recheio cremoso de limão e cobertura de açúcar." },
+    { nome: "Red velvet", preco: 80, foto: "img/redvelvet.jpg", texto: "Massa vermelha aveludada com camadas de creme branco." },
+    { nome: "Fubá", preco: 45, foto: "img/fuba.jpg", texto: "O bolo caseiro de fubá, fofinho e perfeito para o café." }
 ];
 // =======================================
 
