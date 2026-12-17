@@ -8,7 +8,12 @@ const TAMANHOS = [
 const BOLOS = [
     { nome: "Chocolate", preco: 65, foto: "img/chocolate.jpg", texto: "Massa clara com pontinhos de chocolate, recheio e cobertura de chocolate." },
     { nome: "Morango", preco: 75, foto: "img/morango.jpg", texto: "Massa branca com creme, chantilly e morangos com calda por cima." },
-    { nome: "Cenoura", preco: 50, foto: "img/cenoura.jpg", texto: "Massa de cenoura com nozes, recheio e cobertura branca cremosa." }
+    { nome: "Cenoura", preco: 50, foto: "img/cenoura.jpg", texto: "Massa de cenoura com nozes, recheio e cobertura branca cremosa." },
+    { nome: "Brigadeiro", preco: 70, texto: "Massa de chocolate com recheio e cobertura de brigadeiro." },
+    { nome: "Coco com chocolate", preco: 70, texto: "Massa branca, recheio de coco e cobertura de chocolate." },
+    { nome: "Limão", preco: 60, texto: "Massa leve com creme de limão." },
+    { nome: "Red velvet", preco: 80, texto: "Massa vermelha aveludada com creme branco." },
+    { nome: "Fubá com goiabada", preco: 45, texto: "Bolo caseiro de fubá com pedaços de goiabada." }
 ];
 // =======================================
 
@@ -46,6 +51,7 @@ function total() {
 }
 
 function foto(bolo) {
+    if (!bolo.foto) return criar("div", "Foto em breve", "foto sem_foto");
     const img = criar("img", "", "foto");
     img.src = bolo.foto;
     img.alt = "Foto ilustrativa de bolo de " + bolo.nome.toLowerCase();
