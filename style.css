@@ -1,0 +1,223 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fff8f2;
+    color: #4a2c2a;
+    line-height: 1.5;
+}
+
+.topo {
+    position: sticky;
+    top: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 8%;
+    background-color: #4a2c2a;
+}
+
+.topo a {
+    color: #fff8f2;
+    text-decoration: none;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+section {
+    padding: 60px 8%;
+    text-align: center;
+    scroll-margin-top: 60px;
+}
+
+h1 {
+    font-size: 2.5rem;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 25px;
+}
+
+.destaque {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    gap: 40px;
+    background-color: #ffe0e6;
+}
+
+.botao {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 25px;
+    border-radius: 20px;
+    background-color: #d6336c;
+    color: white;
+    text-decoration: none;
+}
+
+.botao:hover {
+    background-color: #a61e4d;
+}
+
+/* Desenho do bolo feito só com CSS */
+.bolo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.chama {
+    width: 14px;
+    height: 22px;
+    border-radius: 50% 50% 45% 45%;
+    background-color: orange;
+    animation: piscar 0.8s ease-in-out infinite alternate;
+}
+
+.vela {
+    width: 10px;
+    height: 40px;
+    background-color: #4dabf7;
+}
+
+.andar {
+    height: 70px;
+    border-radius: 12px 12px 4px 4px;
+    background: linear-gradient(#d6336c 30%, #f4c48b 30%);
+}
+
+.andar_cima {
+    width: 130px;
+}
+
+.andar_baixo {
+    width: 200px;
+}
+
+.prato {
+    width: 240px;
+    height: 10px;
+    border-radius: 10px;
+    background-color: #adb5bd;
+}
+
+@keyframes piscar {
+    to {
+        transform: scale(0.85);
+    }
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.card {
+    width: 260px;
+    padding: 20px;
+    border-radius: 12px;
+    background-color: white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.fatia {
+    height: 100px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+.chocolate {
+    background: repeating-linear-gradient(#5c3a21 0 20px, #2f1b0e 20px 30px);
+}
+
+.morango {
+    background: repeating-linear-gradient(#ffc9d6 0 20px, #e03131 20px 30px);
+}
+
+.cenoura {
+    background: linear-gradient(#5c3a21 25%, #ffa94d 25%);
+}
+
+footer {
+    padding: 20px;
+    text-align: center;
+    background-color: #4a2c2a;
+    color: #fff8f2;
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.8rem;
+    }
+}
+
+/* Loja */
+[hidden] { display: none !important; }
+html { scroll-padding-top: 90px; }
+section { scroll-margin-top: 0; }
+.chamada { max-width: 520px; }
+.selo { display: inline-block; margin-bottom: 12px; padding: 4px 12px; border-radius: 20px; background: white; font-size: 0.85rem; }
+nav { flex-wrap: wrap; }
+.atalho { font-weight: bold; }
+.subtitulo { margin: -15px 0 30px; }
+.faixa { background-color: #ffeedd; }
+button.botao { border: 0; cursor: pointer; font: inherit; }
+.card { display: flex; flex-direction: column; gap: 10px; }
+.card p { flex: 1; }
+.card .botao { margin-top: 0; }
+input, select, textarea { width: 100%; padding: 10px; border: 1px solid #d9c3b8; border-radius: 8px; background: white; color: inherit; font: inherit; font-size: 16px; }
+.caixa { max-width: 520px; margin: 0 auto; padding: 20px; border-radius: 12px; background: white; box-shadow: 0 4px 12px rgba(0,0,0,0.1); text-align: left; }
+#itens { list-style: none; }
+#itens li { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 10px 0; border-bottom: 1px solid #eee; }
+.controles { display: flex; align-items: center; gap: 10px; }
+.controles button { width: 32px; height: 32px; border: 1px solid #d6336c; border-radius: 50%; background: white; color: #d6336c; font-size: 1.1rem; cursor: pointer; }
+.total { margin: 15px 0; text-align: right; font-size: 1.15rem; }
+form label { display: block; margin: 12px 0 4px; font-weight: bold; }
+#aviso { margin-top: 10px; }
+pre { margin-top: 15px; padding: 12px; border-radius: 8px; background: #fff8f2; white-space: pre-wrap; overflow-wrap: anywhere; font: inherit; }
+.botao.whatsapp { background: #128c4a; margin-right: 10px; }
+.botao.secundario { background: #4a2c2a; }
+.passos { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; list-style: none; }
+.passos li { width: 200px; padding: 18px; border-radius: 12px; background: white; }
+.passos strong { display: block; margin-bottom: 6px; }
+details { max-width: 520px; margin: 0 auto 10px; padding: 14px; border-radius: 8px; background: white; text-align: left; }
+summary { cursor: pointer; font-weight: bold; }
+@media (max-width: 480px) {
+    .topo { padding: 10px 5%; gap: 4px; }
+    .logo { font-size: 1.2rem; }
+    nav { gap: 12px; font-size: 0.85rem; }
+    nav a[href="#duvidas"] { display: none; }
+    section { padding: 40px 5%; }
+}
+
+.foto { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; }
+.nota { margin-top: 20px; font-size: 0.85rem; }
